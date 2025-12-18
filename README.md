@@ -1,0 +1,2 @@
+# Mj
+Getting rich
